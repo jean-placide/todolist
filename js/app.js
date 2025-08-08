@@ -38,11 +38,13 @@ button.addEventListener("click",()=>{
       //console.log(checkbox.checked)
       if(checkbox.checked){
          span.style.textDecoration="line-through"
+         console.log(span)
       }
       else{
          span.style.textDecoration="none"
       }
    })
+
 });
 
 //console.log(button);
